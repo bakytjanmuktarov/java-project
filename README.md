@@ -7,11 +7,13 @@ This program compares two text files. It shows how similar they are, finds the c
 ## Links (Ссылки)
 
 - Presentation (Презентация): (https://drive.google.com/file/d/1YebJU6EUZ_vFoS16WB3qNUeo51jCDBWX/view?usp=sharing)
-- Video (Видео): 
+- Video (Видео): https://youtu.be/64JVncj5L5k
+- Video (google drive): https://drive.google.com/file/d/1zoWyes1DgHQtrGtKtuYVViSIoj_DCwlP/view?usp=drive_link
 
 ## How to run
 
 You need JDK 11 or newer.
+download zip file open in explorer and open in intelliJ idea
 ## Files
 
 src/PlagiarismChecker.java         all the code (21 functions)
