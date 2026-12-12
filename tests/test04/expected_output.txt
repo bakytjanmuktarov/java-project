@@ -1,0 +1,32 @@
+=== PLAGIARISM & SIMILARITY REPORT ===
+Document A: doc_a.txt (17 words)
+Document B: doc_b.txt (32 words)
+
+--- SIMILARITY METRICS ---
+Unique Word Similarity (Jaccard):   55.17% (16 / 29 unique words)
+3-Gram Phrase Similarity (Jaccard): 50.00% (15 / 30 phrases)
+Overall Risk Verdict:               MODERATE SIMILARITY
+
+--- MATCHED PHRASES (3-GRAMS) ---
+1. "recursion is a"
+2. "is a method"
+3. "a method where"
+4. "method where a"
+5. "where a function"
+6. "a function calls"
+7. "function calls itself"
+8. "calls itself to"
+9. "itself to solve"
+10. "to solve smaller"
+11. "solve smaller versions"
+12. "smaller versions of"
+13. "versions of the"
+14. "of the same"
+15. "the same problem"
+
+--- SHARED KEYWORDS (TOP FREQUENCY) ---
+- a (A: 2, B: 2)
+- recursion (A: 1, B: 1)
+- is (A: 1, B: 1)
+- method (A: 1, B: 1)
+- where (A: 1, B: 1)

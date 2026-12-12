@@ -1,0 +1,21 @@
+=== PLAGIARISM & SIMILARITY REPORT ===
+Document A: doc_a.txt (6 words)
+Document B: doc_b.txt (6 words)
+
+--- SIMILARITY METRICS ---
+Unique Word Similarity (Jaccard):   100.00% (6 / 6 unique words)
+3-Gram Phrase Similarity (Jaccard): 100.00% (4 / 4 phrases)
+Overall Risk Verdict:               HIGH SIMILARITY
+
+--- MATCHED PHRASES (3-GRAMS) ---
+1. "quick brown fox"
+2. "brown fox river"
+3. "fox river flows"
+4. "river flows sea"
+
+--- SHARED KEYWORDS (TOP FREQUENCY) ---
+- quick (A: 1, B: 1)
+- brown (A: 1, B: 1)
+- fox (A: 1, B: 1)
+- river (A: 1, B: 1)
+- flows (A: 1, B: 1)

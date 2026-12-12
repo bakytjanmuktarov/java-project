@@ -1,0 +1,1 @@
+Some text that is not empty at all, just for comparison.

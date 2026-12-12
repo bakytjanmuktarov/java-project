@@ -1,0 +1,1 @@
+In computer science classes we learn many ideas. Recursion is a method where a function calls itself to solve smaller versions of the same problem. We also learn about loops and arrays.

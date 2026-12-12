@@ -1,0 +1,24 @@
+=== PLAGIARISM & SIMILARITY REPORT ===
+Document A: doc_a.txt (9 words)
+Document B: doc_b.txt (9 words)
+
+--- SIMILARITY METRICS ---
+Unique Word Similarity (Jaccard):   100.00% (9 / 9 unique words)
+3-Gram Phrase Similarity (Jaccard): 100.00% (7 / 7 phrases)
+Overall Risk Verdict:               HIGH SIMILARITY
+
+--- MATCHED PHRASES (3-GRAMS) ---
+1. "hello world this"
+2. "world this is"
+3. "this is a"
+4. "is a test"
+5. "a test of"
+6. "test of the"
+7. "of the checker"
+
+--- SHARED KEYWORDS (TOP FREQUENCY) ---
+- hello (A: 1, B: 1)
+- world (A: 1, B: 1)
+- this (A: 1, B: 1)
+- is (A: 1, B: 1)
+- a (A: 1, B: 1)

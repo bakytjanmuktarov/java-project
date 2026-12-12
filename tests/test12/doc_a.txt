@@ -1,0 +1,4 @@
+Loops repeat   code.
+
+	For loops count;
+   while loops wait (for a condition).

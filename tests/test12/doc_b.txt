@@ -1,0 +1,1 @@
+loops repeat code for loops count while loops wait for a condition

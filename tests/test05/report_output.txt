@@ -1,0 +1,18 @@
+=== PLAGIARISM & SIMILARITY REPORT ===
+Document A: doc_a.txt (13 words)
+Document B: doc_b.txt (13 words)
+
+--- SIMILARITY METRICS ---
+Unique Word Similarity (Jaccard):   100.00% (12 / 12 unique words)
+3-Gram Phrase Similarity (Jaccard): 0.00% (0 / 22 phrases)
+Overall Risk Verdict:               LOW SIMILARITY
+
+--- MATCHED PHRASES (3-GRAMS) ---
+(no matching phrases)
+
+--- SHARED KEYWORDS (TOP FREQUENCY) ---
+- the (A: 2, B: 2)
+- quick (A: 1, B: 1)
+- brown (A: 1, B: 1)
+- fox (A: 1, B: 1)
+- jumps (A: 1, B: 1)

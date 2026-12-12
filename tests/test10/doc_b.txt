@@ -1,0 +1,1 @@
+A hash tables structure stores keys and values, and hash tables give fast lookups.
