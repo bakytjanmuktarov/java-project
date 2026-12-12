@@ -6,29 +6,14 @@ This program compares two text files. It shows how similar they are, finds the c
 
 ## Links (Ссылки)
 
-- Presentation (Презентация): <ВСТАВЬТЕ ССЫЛКУ / PASTE LINK>
-- Video (Видео): <ВСТАВЬТЕ ССЫЛКУ / PASTE LINK>
+- Presentation (Презентация): (https://drive.google.com/file/d/1YebJU6EUZ_vFoS16WB3qNUeo51jCDBWX/view?usp=sharing)
+- Video (Видео): 
 
 ## How to run
 
 You need JDK 11 or newer.
-
-```bash
-javac src/PlagiarismChecker.java
-
-java -cp src PlagiarismChecker                                          # doc_a.txt + doc_b.txt -> report_output.txt
-java -cp src PlagiarismChecker doc_a.txt doc_b.txt report_output.txt    # your own files
-java -cp src PlagiarismChecker doc_a.txt doc_b.txt report_output.txt stopwords   # ignore stop words
-java -cp src PlagiarismChecker --test                                   # run all tests
-```
-
-The report is printed on the screen and saved in the output file.
-
-In IntelliJ: put your texts in `doc_a.txt` and `doc_b.txt` and press Run. To use other file names or `--test`, open **Run -> Edit Configurations** and write them in **Program arguments**.
-
 ## Files
 
-```
 src/PlagiarismChecker.java         all the code (21 functions)
 doc_a.txt, doc_b.txt               example input files
 report_output.txt                  example report
@@ -37,7 +22,7 @@ tests/testNN/doc_b.txt             input file B
 tests/testNN/expected_output.txt   the correct report
 tests/testNN/report_output.txt     report made by the program (created when you run the tests)
 tests/test11/use_stopwords.txt     a flag: stop words are ON in this test
-```
+
 
 ## Overview
 
@@ -114,14 +99,13 @@ How to run: `java -cp src PlagiarismChecker --test`. Result: `13 / 13 tests pass
 ## Screenshots (Скриншоты)
 
 **Program run and report**
+<img width="675" height="504" alt="image" src="https://github.com/user-attachments/assets/d5554a89-102d-4eed-8203-c8647f857d62" />
 
-<!-- Replace the line below with: ![Run](screenshots/run.png) -->
-<ВСТАВЬТЕ СКРИНШОТ / PASTE SCREENSHOT: program run and report>
 
 **Test result (13 / 13)**
 
-<!-- Replace the line below with: ![Tests](screenshots/tests.png) -->
-<ВСТАВЬТЕ СКРИНШОТ / PASTE SCREENSHOT: test result 13 / 13>
+<img width="297" height="343" alt="image" src="https://github.com/user-attachments/assets/1907f991-c076-45d7-a9e9-c29bf65ccbf6" />
+
 
 ---
 
